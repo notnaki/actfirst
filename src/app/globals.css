@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+.aos-base {
+  opacity: 0;
+  transition:
+    opacity 0.65s ease,
+    transform 0.65s ease;
+  will-change: opacity, transform;
+}
+.aos-up {
+  transform: translateY(32px);
+}
+.aos-left {
+  transform: translateX(-32px);
+}
+.aos-right {
+  transform: translateX(32px);
+}
+.aos-base.aos-visible {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .aos-base {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
